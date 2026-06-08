@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шифр Цезаря</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>🔐 Шифр Цезаря</h2>
+
+    <label>📝 Исходный текст:</label>
+    <textarea id="inputText" rows="4" placeholder="Введите текст на русском или английском..."></textarea>
+
+    <label>🔢 Сдвиг (целое число):</label>
+    <input type="number" id="shift" value="3">
+
+    <div class="button-group">
+        <button onclick="encrypt()">🔒 Зашифровать</button>
+        <button onclick="decrypt()">🔓 Расшифровать</button>
+        <button onclick="copyResult()">📋 Скопировать результат в исходный</button>
+        <button onclick="clearAll()">🗑️ Очистить всё</button>
+    </div>
+
+    <label>✨ Результат:</label>
+    <div id="output" class="result"></div>
+
+    <div class="note">
+        💡 Поддерживаются русский (с Ё) и английский алфавиты.<br>
+        Пробелы, знаки препинания и цифры не изменяются. Регистр букв сохраняется.
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
